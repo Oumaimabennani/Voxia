@@ -1,0 +1,62 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Frontend dependencies and builds
+# ==============================
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ==============================
+# Datasets (not published)
+# ==============================
+datasets/
+
+# ==============================
+# Local test recordings and media
+# ==============================
+backend/server_audio_window.wav
+backend/microphone_*.wav
+backend/real_voice*.wav
+backend/test_audio.wav
+backend/test_face*.jpg
+backend/test_video*
+test_face.jpg
+test_video.mp4
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# ==============================
+# IDE files
+# ==============================
+.vscode/
+.idea/
